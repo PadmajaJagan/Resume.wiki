@@ -157,29 +157,29 @@ Role and Responsibilities:
 Environment: Windows 2000, Mainframes, DB2
 
 
-Training and Seminars
+### Training and Seminars
 * Conducted training sessions on Auto insurance domain
 * Conducted training sessions on COGEN insurance tool.
 * Conducted overview sessions on different Client applications.
 
-Certifications
+### Certifications
 * INS 21 certified from AICPCU
 * INS 22 certified from AICPCU
 * DB2 certifications
 
-Education
+### Education
 * Masters in Computer Applications - 1999-2002 
 * Bachelors of science Mathematics 
 * HSc – JBAS school, Teynampet, Chennai, India
 * SSLC – Kendriya Vidyala CLRI, Adyar, Chennai, India
 
-Professional Organizations
+### Professional Organizations
 * Kanbay Software (I) Pvt Limited. (Feb 2004 – Mar 2007)
 * CSC Pvt Ltd (Mar 2007 – Mar 2008)
 
-Publications/Presentations
+### Publications/Presentations
 * Conducted inter team training on APS and Repview module and prepared presentation on it.
 * Conducted inter team training on COGEN insurance tool and prepared presentation of the same.
 
-Awards
+### Awards
 * ‘Contributor of the Month’ award in 21C account
