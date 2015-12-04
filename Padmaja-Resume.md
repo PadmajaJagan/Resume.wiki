@@ -12,9 +12,8 @@
     </b>
     <br />
     <br />
+### Professional Summary
 
-    Professional Summary
-    <br />
     48 months of experience in Software Programming. Sound knowledge of property & casualty Insurance domain. Proven abilities in business/functional analysis. Responsibilities included programming and implementing application systems. Involved in monitoring, identifying and effectively and efficiently solving any issues raised during production support cycles. Performed various testing like Functionality Testing, Integration testing, and Regression Testing and also involved in User Acceptance Testing. Very good interpersonal and communication skills. A good team player.
     <br />
     <br />
