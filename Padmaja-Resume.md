@@ -1,6 +1,7 @@
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
     <meta charset="utf-8" />
+# Padmaja Jagan Mohan Resume
 </head>
 <body>
     <br />
@@ -15,74 +16,26 @@
 ### Professional Summary
 
     48 months of experience in Software Programming. Sound knowledge of property & casualty Insurance domain. Proven abilities in business/functional analysis. Responsibilities included programming and implementing application systems. Involved in monitoring, identifying and effectively and efficiently solving any issues raised during production support cycles. Performed various testing like Functionality Testing, Integration testing, and Regression Testing and also involved in User Acceptance Testing. Very good interpersonal and communication skills. A good team player.
-    <br />
-    <br />
-    <b>Skills Profile</b>
-    <br />
-    <br />
-    <b>Technical</b>
-    <br />
-    <br />
-    <table border="1">
-            <tr>
-                <td>
-                    Operating system
-                </td>
-                <td>
-                    Windows 98/2000/XP/ OS390
-                </td>
-            </tr>
-        <tr>
-            <td>
-                Environment
-            </td>
-            <td>
-                Internet, Client Server and Mainframes
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Database
-            </td>
-            <td>
-                DB2,Oracle,VSAM
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Internet Tools
-            </td>
-            <td>
-                HTML, ASP, JScript, VBScript
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Languages
-            </td>
-            <td>
-                C and C++
-            </td>
-        </tr>
-        <tr>
-            <td>
-                Other
-            </td>
-            <td>
-                XML, MS – Excel, CICS,FILE-AID,ENDEVOR,CHANGEMAN,EXPEDITER
-            </td>
-        </tr>
-    </table>
-    <br />		
-    <br />    		 
 
-    <b>Functional</b>
-    Management and Leadership Skills		Played role  Application Lead
+## Skills Profile
+ 
+   ### Technical
+ * Operating system : Windows 98/2000/XP/ OS390
+* Environment : Internet, Client Server and Mainframes
+* Database : DB2,Oracle,VSAM
+* Internet Tools : HTML, ASP, JScript, VBScript
+* Languages : C and C++
+* Other : XML, MS – Excel, CICS,FILE-AID,ENDEVOR,CHANGEMAN,EXPEDITER
+
+### Functional
+    Management and Leadership Skills		
+Played role  Application Lead
     •	Understand and implement project scope within defined timelines.
     •	Co-ordinate with peer developer team, test manager/onsite coordinator for issue resolution.
     •	Assigning work to team members, tracking and reviewing the work products.
-    •
-    Training & Development 		Took inter team training on Project Specific Applications and COGEN
+    
+    Training & Development 		
+Took inter team training on Project Specific Applications and COGEN
     Insurance Application
 
 
