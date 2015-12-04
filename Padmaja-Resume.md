@@ -18,8 +18,8 @@
 
 ## Skills Profile
  
-   ### Technical
- * Operating system : Windows 98/2000/XP/ OS390
+### Technical
+* Operating system : Windows 98/2000/XP/ OS390
 * Environment : Internet, Client Server and Mainframes
 * Database : DB2,Oracle,VSAM
 * Internet Tools : HTML, ASP, JScript, VBScript
@@ -28,31 +28,23 @@
 
 ### Functional
     Management and Leadership Skills		
-Played role  Application Lead
+    •	Played role  Application Lead.    
     •	Understand and implement project scope within defined timelines.
     •	Co-ordinate with peer developer team, test manager/onsite coordinator for issue resolution.
     •	Assigning work to team members, tracking and reviewing the work products.
     
-    Training & Development 		
-Took inter team training on Project Specific Applications and COGEN
-    Insurance Application
+    Training & Development 
+    •	Took inter team training on Project Specific Applications and COGEN
+    •	Insurance Application
+    •	Assigning work to team members, tracking and reviewing the work products.		
 
+## Professional Experience
 
+    **CSC Ltd. Chennai    **                                            **Feb 2007 – Feb 2008**
 
-
-
-
-
-
-
-
-    Professional Experience
-
-    CSC Ltd. Chennai                                                Feb 2007 – Feb 2008
-
-    Zurich – Nordic Policy Systems
-    Client : Zurich Insurance
-    Role : Module Lead (COGEN Expert)
+    **Zurich – Nordic Policy Systems**
+    **Client **: Zurich Insurance
+    **Role **: Module Lead (COGEN Expert)
 
 
     Our client, Zurich Insurance expanded their business to the Nordic countries Sweden and Denmark.
@@ -62,7 +54,7 @@ Took inter team training on Project Specific Applications and COGEN
     Also facilitate in coding, integrating and testing various modules for the new nordic policy system.
 
 
-    Role and Responsibilities:
+    **Role and Responsibilities:**
     •	Handled the training on COGEN subsystems.
     •	Prepared study material and training documents for COGEN.
     •	Tracking the daily task
@@ -78,7 +70,7 @@ Took inter team training on Project Specific Applications and COGEN
     Environment: Windows 2000, Mainframes, DB2
 
 
-    Kanbay Pvt Ltd, Hyderabad (CapGemini Pvt Ltd)          Feb 2004 – Feb 2007
+    **Kanbay Pvt Ltd, Hyderabad (CapGemini Pvt Ltd)**          **Feb 2004 – Feb 2007**
 
     As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.)
     I was involved in working for the client 21st Century Insurance based in California,
@@ -89,7 +81,7 @@ Took inter team training on Project Specific Applications and COGEN
     APS subsystem in COGEN Insurance application.
 
 
-    Role and Responsibilities         :
+    **Role and Responsibilities **        :
     •	Module Lead for APS Conversion and APS Production Support.
     •	Analysis Of Existing Programs
     •	Preparing Program Specifications as per Client guidelines.
@@ -102,15 +94,15 @@ Took inter team training on Project Specific Applications and COGEN
     •	Tracking and reporting the defects
     •	Attending daily status call and coordinating with client.
 
-    APS Conversion Project
+    **APS Conversion Project** Feb 2004 – May 2005
 
-    Client : 21st CENTURY INSURANCE	Feb 2004 – May 2005
-    Role : Module Lead – APS Functional Changes
-    Company : Kanbay Pvt Ltd.
+    **Client **: 21st CENTURY INSURANCE	
+    **Role **: Module Lead – APS Functional Changes
+    **Company **: Kanbay Pvt Ltd.
 
     APS Functional changes deals with converting the existing functionality for handling Auto insurance related business for California and Oregon state from the Legacy system to APS systems of COGEN Insurance application.
 
-    Responsibilities in project:
+    **Responsibilities in project**:
     •	Played the role of Module lead and assigned tasks to a team of 8.
     •	Analysis Of Existing Programs in Legacy Systems
     •	Preparing Program Specifications as per Client guidelines
@@ -123,11 +115,11 @@ Took inter team training on Project Specific Applications and COGEN
     Environment: OS/390, COBOL, JCL, VSAM, DB2, EXPEDITOR, CHANGEMAN.
 
 
-    APS Production Support
+    **APS Production Support** May 2005 – Feb 2006
 
-    Client : 21st CENTURY INSURANCE					May 2005 – Feb 2006
-    Role : Module Lead – APS Functional Changes
-    Company : Kanbay Pvt Ltd.
+    **Client **: 21st CENTURY INSURANCE					    
+    **Role **: Module Lead – APS Functional Changes
+    **Company **: Kanbay Pvt Ltd.
 
     The APS functionality for California and Oregon states were implemented and
     production jobs were continuously monitored and issues resolved based on criticality
