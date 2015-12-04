@@ -9,7 +9,7 @@
         Padmaja Jagan Mohan <br />
         Phone: 425-922-0551
         <br />
-        <a href="mailto:padmaja_j@hotmail.com">Email Me</a> 
+        <a href="mailto:padmaja_j@hotmail.com">padmaja_j@hotmail.com</a> 
     </b>
     <br />
     <br />
