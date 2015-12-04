@@ -30,7 +30,8 @@
     Management and Leadership Skills		
     •	Played role  Application Lead.    
     •	Understand and implement project scope within defined timelines.
-    •	Co-ordinate with peer developer team, test manager/onsite coordinator for issue resolution.
+    •	Co-ordinate with peer developer team, test manager/onsite coordinator 
+for issue resolution.
     •	Assigning work to team members, tracking and reviewing the work products.
     
     Training & Development 
