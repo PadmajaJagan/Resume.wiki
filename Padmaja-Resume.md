@@ -80,7 +80,7 @@ Role and Responsibilities :
 * Tracking and reporting the defects
 * Attending daily status call and coordinating with client.
 
-### APS Conversion Project (Feb 2004 – May 2005)
+APS Conversion Project (Feb 2004 – May 2005)
 
 Client: 21st CENTURY INSURANCE	
 Role: Module Lead – APS Functional Changes
