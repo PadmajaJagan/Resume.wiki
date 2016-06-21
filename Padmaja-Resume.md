@@ -54,17 +54,21 @@ Project description:
 The Microsoft Edge browser launches Developer tools in Horizontal docked state or undocked state. The scope of this project was to implement the vertical docking of the Edge browser.
 
 Description:
+
 Microsoft Edge Web developer tools displays the F12 debugger contents in either a Horizontal Docked state or in a separate window as undocked state. The objective of this project was to facilitate the end users to view their web debugging contents in the Vertical Docked state.
 Worked on implementing the Vertical Docking functionality for Edge Web Browser and allow toggling between the other F12 view states. Also implemented vertical grid splitter that would separate the Web content and the vertical F12 Contents. Implemented the resize ability for the vertical grid so the F12 contents can be resized to expand or shrink. Worked on Technologies such as XAML, C#, C++/CX and JavaScript. Used Tools such as Visual Studios, Win debugger.  
+
 Roles &Responsibilities: 
 •	Design and technical specifications 
 •	Workflow implementation
+
 Languages, Technologies and Tools used 
-JavaScript
-C++/CX, C# developer
+
+JavaScript, C++/CX, C# developer
 UI experience with C++/XAML
 MVVM Design Pattern
 Visual Studio, Win debugger
+
 Source Control: Source depot
 
 ### LEAP (Industry Explorer) Website 
@@ -74,24 +78,31 @@ Website: http://www.industryexplorers.com/
 Microsoft -Redmond
 
 Project description: 
+
 The LEAP (Microsoft) is a 16- Week immersive program that attracts professionals with expertise in different industries and seek a career change or re-entry into the Software development world. The LEAP website is the portal that illustrates and elaborates LEAPS mission, opportunities and process to apply for the program. The objective is to design and build a website and application portal for the LEAP cohort program. Also develop a Recruiter dashboard that will be used by the LEAP recruitment team and Interviewers. This includes features to shortlist, invite, and decline or follow up candidates.
 
 Description: 
+
 Phase 1 - Was part of the development team responsible for building and launching LEAP (Industry Explorers) web Site. This web site is the portal that attracts applicants for Microsoft Diversity Employment program. 
+
 Phase 2 – Was part of the development team that built and launched the Recruiter Management Dashboard. Some of the features included in the dashboard were 
+
 Shortlisting applicants, 
 Invite/reject applicants
 automatically send Invite/Reject response letters
 Schedule interviews 
 Invite/reject candidates to the LEAP cohort program
 Send newsletters about LEAP updates and cohort information
+
 Roles and Responsibilities:
 Full stack developer (Node.Js, JQuery, MVC, C#, SQL azure)
 
 Languages, Technologies and Tools used:
+
 HTML, JavaScript, JQuery, C#.Net, MVC, SQL Azure, Node.js, TDS (Node.js package).
- ASP.NET MVC 4.0, C#, SendGrid (email tool)
+ASP.NET MVC 4.0, C#, SendGrid (email tool)
 Web Developer tools, Sublime, Visual Studio
+
 Source Control: GitHub
 
 
