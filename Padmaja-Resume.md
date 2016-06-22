@@ -33,7 +33,7 @@ I am a good team player and have good interpersonal and communication skills. I 
 
 ### Functional
 Management and Leadership Skills		
-* Played role  Application Lead.    
+* Played role of Application Lead.    
 * Understand and implement project scope within defined timelines.
 * Co-ordinate with peer developer team, test manager/onsite coordinator for issue resolution.
 * Assigning work to team members, tracking and reviewing the work products.
