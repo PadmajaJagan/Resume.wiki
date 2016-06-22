@@ -48,7 +48,7 @@ Training & Development
 ### Microsoft Corporation - Redmond (Feb 2016 - Jun 2016)
 
 #####F12 Web Developer Tools
-*Team:* JavaScript Language and Diagnostics Tools (DEVDIV) Team
+**Team:** JavaScript Language and Diagnostics Tools (DEVDIV) Team
 
 *Project Summary:*   
 The Microsoft Edge browser launches Developer tools in Horizontal docked state or undocked state. The scope of this project was to implement the vertical docking of the Edge browser.
