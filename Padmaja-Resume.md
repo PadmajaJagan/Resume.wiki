@@ -22,7 +22,7 @@ I am a good team player and have good interpersonal and communication skills. I 
 ## Skills Profile
  
 ### Technical
-* Operating system : Windows 98/2000/XP/ OS390
+* Operating system : Windows, Mainframes
 * Environment : Internet, Client Server and Mainframes
 * Database : SQL,DB2,Oracle,VSAM
 * Internet Tools : HTML, CSS, JavaScript, JQuery
@@ -121,8 +121,6 @@ Role and Responsibilities:
 * Creation of test cases after analyzing the functional specifications.
 * Maintaining Status report on daily basis and coordinating with the client for the exact client requirement
 
- Environment: Windows 2000, Mainframes, DB2
-
 ### Kanbay Pvt Ltd, Hyderabad (CapGemini Pvt Ltd) (Feb 2004 – Feb 2007)
 
 As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.), I was involved in working for the client 21st Century Insurance based in California, Our client, 21st Century Insurance Group of USA, proposed to expand their business to various states in USA. It also intended to migrate the existing business applications form Legacy policy subsystem,    Casualty and Motor cyclebusiness application for CA state from Legacy subsystem to APS subsystem in COGEN Insurance application.
@@ -157,8 +155,6 @@ Responsibilities in project:
 * Involved in the DMV and Vehicle task in APS functional Changes.
 * Analyzed existing Legacy programs to prepare Inventory list.
 * Coded utility programs to manipulate existing data in DB2 tables.
-Environment: OS/390, COBOL, JCL, VSAM, DB2, EXPEDITOR, CHANGEMAN.
-
 
 APS Production Support ( May 2005 – Feb 2006)
 
@@ -174,8 +170,6 @@ Responsibilities in project:
 * Identifying issues and its effects.
 * Prioritizing issues in APS, DMV, Vehicle, Ebilling and Claims modules and resolving it
 * Restarting the batch cycles
-Environment: OS/390, COBOL, JCL, VSAM, DB2, EXPEDITOR, CHANGEMAN.
-
 
 APS New States Wave 2.2 (Mar 2006 - Aug 2006)
 
@@ -214,8 +208,6 @@ Role and Responsibilities:
 * Identifying critical workflows and scenarios.
 * Creation of test cases after analyzing the functional specifications.
 * Maintaining Status report on daily basis and coordinating with the client for the exact client requirement
-Environment: Windows 2000, Mainframes, DB2
-
 
 ### Training and Seminars
 * Conducted training sessions on Auto insurance domain
