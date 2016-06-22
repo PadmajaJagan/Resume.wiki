@@ -47,7 +47,7 @@ Training & Development
 
 ### Microsoft Corporation - Redmond (Feb 2016 - Jun 2016)
 
-F12 Web Developer Tools
+####F12 Web Developer Tools
 Team: JavaScript Language and Diagnostics Tools (DEVDIV) Team
 
 Project description:   
