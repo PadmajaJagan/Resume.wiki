@@ -63,7 +63,7 @@ Worked on implementing the Vertical Docking functionality for Edge Web Browser a
 •	Design and technical specifications 
 •	Workflow implementation
 
-*Languages, Technologies and Tools used:* 
+**Languages, Technologies and Tools used:** 
 JavaScript, C++/CX, C# developer
 UI experience with C++/XAML
 MVVM Design Pattern
@@ -110,7 +110,7 @@ Role: Module Lead (COGEN Expert)
 
 Our client, Zurich Insurance expanded their business to the Nordic countries Sweden and Denmark. They wanted to Create a new COGEN Policy Subsystem for these new business expansion. As a module lead my task was to educate and train the team of 10 on various COGEN subsystems and provide knowledge on how these systems interact with each other. Also facilitate in coding, integrating and testing various modules for the new nordic policy system.
 
-Role and Responsibilities:
+**Role and Responsibilities:**
 * Handled the training on COGEN subsystems.
 * Prepared study material and training documents for COGEN.
 * Tracking the daily task
@@ -127,7 +127,7 @@ Role and Responsibilities:
 
 As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.), I was involved in working for the client 21st Century Insurance based in California, Our client, 21st Century Insurance Group of USA, proposed to expand their business to various states in USA. It also intended to migrate the existing business applications form Legacy policy subsystem,    Casualty and Motor cyclebusiness application for CA state from Legacy subsystem to APS subsystem in COGEN Insurance application.
 
-Role and Responsibilities :
+**Role and Responsibilities :**
 * Module Lead for APS Conversion and APS Production Support.
 * Analysis Of Existing Programs
 * Preparing Program Specifications as per Client guidelines.
@@ -147,13 +147,13 @@ Role: Software Developer
 
 Worked on development and maintenance of Export shipment database details. This portal helped in tracking the shipping details of different products, models and styles of fabric to different customers/distributers, worldwide. It also heled the designers track the customer’s request for specific designs by item code and map the volume ordered to the volume/units available at the warehouse. If short, then place order with the manufacturer and respond to the customer with the timeline by which the products can be shipped/delivered.
 
-*Used technologies:* Asp.Net, IIS and SQL.   
+**Used technologies:** Asp.Net, IIS and SQL.   
 
 ### Wipro Technologies – Bangalore
 
 (Feb 2002 – Feb 2003)
-Team: Training Department
-Role: Software Developer Intern
+**Team:** Training Department
+**Role:** Software Developer Intern
 
 Worked on developing the internal web portal for countries such as Japan and Spain. This portal would be used by Wipro employees who travel for official purposes to gain knowledge of these countries culture, economy, important locations and local businesses such as restaurants, hospitals, nearby schools, the Indian embassy locations, Wipro contact information in case of emergencies and other places of interest that would enable and facilitate the employees stay in that country.
 The website also hosted some language tutorials to Spanish and Japanese languages that would help them on a minimal basis to communicate with the locals in case on emergencies.
