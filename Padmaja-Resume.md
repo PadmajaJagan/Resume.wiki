@@ -47,7 +47,7 @@ Training & Development
 
 ### Microsoft Corporation - Redmond (Feb 2016 - Jun 2016)
 
-####F12 Web Developer Tools
+#####F12 Web Developer Tools
 Team: JavaScript Language and Diagnostics Tools (DEVDIV) Team
 
 Project description:   
@@ -71,9 +71,9 @@ Visual Studio, Win debugger
 
 Source Control: Source depot
 
-### LEAP (Industry Explorer) Website 
+##### LEAP (Industry Explorer) Website 
 
-#### LEAP Full Stack Development Team
+###### LEAP Full Stack Development Team
 Website: http://www.industryexplorers.com/
 Microsoft -Redmond
 
