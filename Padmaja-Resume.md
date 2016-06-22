@@ -39,7 +39,7 @@ Management and Leadership Skills
 * Assigning work to team members, tracking and reviewing the work products.
    
 Training & Development 
-* Took inter team training on Project Specific Applications and COGEN
+* Conducted inter team training on Project Specific Applications and COGEN
 * Insurance Application
 * Assigning work to team members, tracking and reviewing the work products.		
 
