@@ -138,76 +138,23 @@ Role and Responsibilities :
 * Tracking and reporting the defects
 * Attending daily status call and coordinating with client.
 
-APS Conversion Project (Feb 2004 – May 2005)
+### Ahila Exports
+(March 2003 –  Feb 2004)
+Adyar, Chennai India
+Role: Software Developer
 
-Client: 21st CENTURY INSURANCE	
-Role: Module Lead – APS Functional Changes
-Company: Kanbay Pvt Ltd.
+Worked on development and maintenance of Export shipment database details. This portal helped in tracking the shipping details of different products, models and styles of fabric to different customers/distributers, worldwide. It also heled the designers track the customer’s request for specific designs by item code and map the volume ordered to the volume/units available at the warehouse. If short, then place order with the manufacturer and respond to the customer with the timeline by which the products can be shipped/delivered.
+Used technologies such as Asp.Net, IIS and SQL.   
 
-APS Functional changes deals with converting the existing functionality for handling Auto insurance related business for California and Oregon state from the Legacy system to APS systems of COGEN Insurance application.
+### Wipro Technologies – Bangalore
 
-Responsibilities in project:
-* Played the role of Module lead and assigned tasks to a team of 8.
-* Analysis Of Existing Programs in Legacy Systems
-* Preparing Program Specifications as per Client guidelines
-* Coding , Unit Testing And Reviewing
-* ABEND Resolution
-* Involved in the DMV and Vehicle task in APS functional Changes.
-* Analyzed existing Legacy programs to prepare Inventory list.
-* Coded utility programs to manipulate existing data in DB2 tables.
+(Feb 2002 – Feb 2003)
+Team: Training Department
+Role: Software Developer Intern
 
-APS Production Support ( May 2005 – Feb 2006)
-
-Client: 21st CENTURY INSURANCE					    
-Role: Module Lead – APS Functional Changes
-Company: Kanbay Pvt Ltd.
-
-The APS functionality for California and Oregon states were implemented and production jobs were continuously monitored and issues resolved based on criticality and effect on every day policy detail maintenance.
-
-Responsibilities in project:
-* Played the role of Module lead for a team of 4.
-* Continuous on call availability.
-* Identifying issues and its effects.
-* Prioritizing issues in APS, DMV, Vehicle, Ebilling and Claims modules and resolving it
-* Restarting the batch cycles
-
-APS New States Wave 2.2 (Mar 2006 - Aug 2006)
-
-Client : 21st Century insurance
-Role : Team Member
-Company : Kanbay Pvt Ltd.
-
-Our client, 21st Century Insurance Group of USA, wanted to expand their business into four more states namely Missouri, Minnosetta, Wisconsin, Colorado. As a part of the development team, we were responsible for coding the new programs for inclusion of these states and handling new policies for various categories in Auto Insurance Division. Also part of our responsibily was test the changes made to the application for these new states.
-
-Role and Responsibilities:
-* Allocating and Tracking the daily task
-* Analysis Of Existing Programs in APS Systems
-* Preparing Program Specifications as per Client guidelines
-* Coding , Unit Testing And Reviewing
-* ABEND Resolution
-* Review of test cases prepared by team members
-* Tracking and reporting the defects.
-* Maintaining execution status report and defect status report.
-
-APS New States – Wave 2.1 (Aug 2006- Feb 2007)
-
-Client: 21st Century Insurance
-Role: Team Member
-Company: Kanbay Pvt Ltd.
-
-Our client, 21st Century Insurance Group of USA, wants to expand their business into New Jersey, Georgia, Pennysilvania and Georgia in USA. Our tas was to incorporate the inclusion of these new states in the existing APS application system and test the changes made to the application and its effect on the application systems linked to the APS such as EBilling Claims and Underwriting systems.
-
-Role and Responsibilities:
-* Handled the application individually.
-* Tracking the daily task
-* Analysis Of Existing Programs in APS Systems
-* Preparing Program Specifications as per Client guidelines
-* Coding , Unit Testing And Reviewing
-* ABEND Resolution
-* Analyzing the use cases and preparing high-level test conditions for the application Repview and APS.
-* Identifying critical workflows and scenarios.
-* Creation of test cases after analyzing the functional specifications.
-* Maintaining Status report on daily basis and coordinating with the client for the exact client requirement
+Worked on developing the internal web portal for countries such as Japan and Spain. This portal would be used by Wipro employees who travel for official purposes to gain knowledge of these countries culture, economy, important locations and local businesses such as restaurants, hospitals, nearby schools, the Indian embassy locations, Wipro contact information in case of emergencies and other places of interest that would enable and facilitate the employees stay in that country.
+The website also hosted some language tutorials to Spanish and Japanese languages that would help them on a minimal basis to communicate with the locals in case on emergencies.
+Used Technologies such as Asp.Net, IIS, Access and SQL.
 
 ### Training and Seminars
 * Conducted training sessions on Auto insurance domain
