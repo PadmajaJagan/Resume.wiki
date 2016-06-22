@@ -57,7 +57,7 @@ The Microsoft Edge browser launches Developer tools in Horizontal docked state o
 Microsoft Edge Web developer tools displays the F12 debugger contents in either a Horizontal Docked state or in a separate window as undocked state. The objective of this project was to facilitate the end users to view their web debugging contents in the Vertical Docked state.
 Worked on implementing the Vertical Docking functionality for Edge Web Browser and allow toggling between the other F12 view states. Also implemented vertical grid splitter that would separate the Web content and the vertical F12 Contents. Implemented the resize ability for the vertical grid so the F12 contents can be resized to expand or shrink. Worked on Technologies such as XAML, C#, C++/CX and JavaScript. 
 
-**Used Tools: ** Visual Studios, Win debugger.  
+*Used Tools: * Visual Studios, Win debugger.  
 
 **Roles &Responsibilities:** 
 •	Design and technical specifications 
