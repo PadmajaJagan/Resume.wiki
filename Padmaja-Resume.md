@@ -73,7 +73,7 @@ Source Control: Source depot
 
 ### LEAP (Industry Explorer) Website 
 
-Team: LEAP Full Stack Development Team
+#### LEAP Full Stack Development Team
 Website: http://www.industryexplorers.com/
 Microsoft -Redmond
 
