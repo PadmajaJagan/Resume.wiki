@@ -14,7 +14,7 @@
     <br />
     <br />
 ### Professional Summary
-I am a versatile professional with 4+ years of experience in application development. I have an excellent track record for developing and debugging features and also involved in monitoring, identifying and efficiently solving any issues during production support cycles. I have good understanding of object-oriented programming in C#, C++/CX and Microsoft tools and technologies. I have also worked on Full stack web development involving Node.Js applications and .Net applications. Also have experience working on cloud based projects. 
+I am a versatile professional with 4+ years of experience in application development. I have an excellent track record for developing and debugging features and also involved in monitoring, identifying and efficiently solving any issues during production support cycles. I have good understanding of object-oriented programming in C#, C++/CX and Microsoft tools and technologies such as ASP.Net, SQL, XAML and Visual Studio IDE. I have also worked on Full stack web development involving Node.Js applications, JavaScript, JQuery and .Net applications. Also have experience working on cloud based projects.  
 
 I am a good team player and have good interpersonal and communication skills. I am very comfortable working either independently or in a shared space. 
 
