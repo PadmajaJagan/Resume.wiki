@@ -55,7 +55,9 @@ The Microsoft Edge browser launches Developer tools in Horizontal docked state o
 
 **Description:**
 Microsoft Edge Web developer tools displays the F12 debugger contents in either a Horizontal Docked state or in a separate window as undocked state. The objective of this project was to facilitate the end users to view their web debugging contents in the Vertical Docked state.
-Worked on implementing the Vertical Docking functionality for Edge Web Browser and allow toggling between the other F12 view states. Also implemented vertical grid splitter that would separate the Web content and the vertical F12 Contents. Implemented the resize ability for the vertical grid so the F12 contents can be resized to expand or shrink. Worked on Technologies such as XAML, C#, C++/CX and JavaScript. Used Tools such as Visual Studios, Win debugger.  
+Worked on implementing the Vertical Docking functionality for Edge Web Browser and allow toggling between the other F12 view states. Also implemented vertical grid splitter that would separate the Web content and the vertical F12 Contents. Implemented the resize ability for the vertical grid so the F12 contents can be resized to expand or shrink. Worked on Technologies such as XAML, C#, C++/CX and JavaScript. 
+
+**Used Tools: ** Visual Studios, Win debugger.  
 
 **Roles &Responsibilities:** 
 •	Design and technical specifications 
@@ -144,6 +146,7 @@ Adyar, Chennai India
 Role: Software Developer
 
 Worked on development and maintenance of Export shipment database details. This portal helped in tracking the shipping details of different products, models and styles of fabric to different customers/distributers, worldwide. It also heled the designers track the customer’s request for specific designs by item code and map the volume ordered to the volume/units available at the warehouse. If short, then place order with the manufacturer and respond to the customer with the timeline by which the products can be shipped/delivered.
+
 **Used technologies:** Asp.Net, IIS and SQL.   
 
 ### Wipro Technologies – Bangalore
@@ -154,6 +157,7 @@ Role: Software Developer Intern
 
 Worked on developing the internal web portal for countries such as Japan and Spain. This portal would be used by Wipro employees who travel for official purposes to gain knowledge of these countries culture, economy, important locations and local businesses such as restaurants, hospitals, nearby schools, the Indian embassy locations, Wipro contact information in case of emergencies and other places of interest that would enable and facilitate the employees stay in that country.
 The website also hosted some language tutorials to Spanish and Japanese languages that would help them on a minimal basis to communicate with the locals in case on emergencies.
+
 **Used Technologies :** Asp.Net, IIS, Access and SQL.
 
 ### Training and Seminars
