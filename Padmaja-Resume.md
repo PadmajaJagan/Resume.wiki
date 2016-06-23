@@ -47,7 +47,7 @@ Training & Development
 
 ### Microsoft Corporation - Redmond (Feb 2016 - Jun 2016)
 
-#####F12 Web Developer Tools
+####F12 Web Developer Tools
 **Team:** JavaScript Language and Diagnostics Tools (DEVDIV) Team
 
 **Project Summary:**   
@@ -71,7 +71,7 @@ Visual Studio, Win debugger
 
 **Source Control:** Source depot
 
-##### LEAP (Industry Explorer) Website 
+#### LEAP (Industry Explorer) Website 
 
 **Team:** LEAP Full Stack Development Team
 **Website:** http://www.industryexplorers.com/
@@ -141,9 +141,10 @@ As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.), I was inv
 * Attending daily status call and coordinating with client.
 
 ### Ahila Exports
+
 (March 2003 –  Feb 2004)
 Adyar, Chennai India
-Role: Software Developer
+**Role:** Software Developer
 
 Worked on development and maintenance of Export shipment database details. This portal helped in tracking the shipping details of different products, models and styles of fabric to different customers/distributers, worldwide. It also heled the designers track the customer’s request for specific designs by item code and map the volume ordered to the volume/units available at the warehouse. If short, then place order with the manufacturer and respond to the customer with the timeline by which the products can be shipped/delivered.
 
