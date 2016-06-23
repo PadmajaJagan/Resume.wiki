@@ -140,10 +140,7 @@ As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.), I was inv
 * Tracking and reporting the defects
 * Attending daily status call and coordinating with client.
 
-### Ahila Exports - Chennai, India
-
-(March 2003 –  Feb 2004)
-
+### Ahila Exports - Chennai, India (March 2003 –  Feb 2004)
 
 **Role:** Software Developer
 
@@ -151,9 +148,7 @@ Worked on development and maintenance of Export shipment database details. This 
 
 **Used technologies:** Asp.Net, IIS and SQL.   
 
-### Wipro Technologies – Bangalore, India
-
-(Feb 2002 – Feb 2003)
+### Wipro Technologies – Bangalore, India (Feb 2002 – Feb 2003)
 
 **Team:** Training Department
 
