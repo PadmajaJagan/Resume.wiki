@@ -140,26 +140,29 @@ As an Associate Consultant in Kanbay Pvt Ltd (Now CapGemini Pvt Ltd.), I was inv
 * Tracking and reporting the defects
 * Attending daily status call and coordinating with client.
 
-### Ahila Exports
+### Ahila Exports - Chennai, India
 
 (March 2003 –  Feb 2004)
-Adyar, Chennai India
+
+
 **Role:** Software Developer
 
 Worked on development and maintenance of Export shipment database details. This portal helped in tracking the shipping details of different products, models and styles of fabric to different customers/distributers, worldwide. It also heled the designers track the customer’s request for specific designs by item code and map the volume ordered to the volume/units available at the warehouse. If short, then place order with the manufacturer and respond to the customer with the timeline by which the products can be shipped/delivered.
 
 **Used technologies:** Asp.Net, IIS and SQL.   
 
-### Wipro Technologies – Bangalore
+### Wipro Technologies – Bangalore, India
 
 (Feb 2002 – Feb 2003)
+
 **Team:** Training Department
+
 **Role:** Software Developer Intern
 
 Worked on developing the internal web portal for countries such as Japan and Spain. This portal would be used by Wipro employees who travel for official purposes to gain knowledge of these countries culture, economy, important locations and local businesses such as restaurants, hospitals, nearby schools, the Indian embassy locations, Wipro contact information in case of emergencies and other places of interest that would enable and facilitate the employees stay in that country.
 The website also hosted some language tutorials to Spanish and Japanese languages that would help them on a minimal basis to communicate with the locals in case on emergencies.
 
-*Used Technologies :* Asp.Net, IIS, Access and SQL.
+**Used Technologies :** Asp.Net, IIS, Access and SQL.
 
 ### Training and Seminars
 * Conducted training sessions on Auto insurance domain
